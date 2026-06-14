@@ -8,7 +8,7 @@
 ## 🚀 About Me
 
 * I enjoy solving programming problems and building projects
-* Currently learning C, C++, and Machine Learning
+* Currently learning Python, and Machine Learning
 * Interested in Embedded Systems, AI, and Software Development
 
 ---
@@ -20,7 +20,7 @@
 * Problem Solving
 * Beginner Machine Learning
 * Basic Data Structures
-
+• Python (Fundamentals)
 ---
 
 ## 📂 Projects
@@ -28,14 +28,6 @@
 * ⚙️ ATM Simulation System (C)
 * 🧮 Scientific Calculator (C++)
 * 📊 Student Management System (Upcoming)
-
----
-
-## 🌱 Currently Learning
-
-* Data Structures & Algorithms
-* Embedded Systems
-* Machine Learning Fundamentals
 
 ---
 
