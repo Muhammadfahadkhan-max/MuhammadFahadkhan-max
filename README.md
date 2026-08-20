@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Muhammad Fahad Khan
 
-🎓 Second-Year BS Electrical Engineering Student
+🎓 Third-Year BS Electrical Engineering Student
 💻 Aspiring Embedded Systems| ML Enthusiast
 
 ---
